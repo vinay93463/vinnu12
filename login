@@ -1,3 +1,3 @@
-enter your name
+enter your email
 enter your password
 submit
